@@ -1,10 +1,10 @@
 # LibraShare
 
-📚 A modern library application for sharing and discovering books.
+A modern library application for sharing and discovering books.
 
 LibraShare is a full-stack web application built with Next.js and Express that enables users to browse, share, and manage book collections. Connect with other book enthusiasts and build your personal library.
 
-## 🚀 Features
+## Features
 
 - **Book Discovery** - Browse and search a collection of shared books
 - **User Authentication** - Secure sign-up and login functionality
@@ -13,7 +13,7 @@ LibraShare is a full-stack web application built with Next.js and Express that e
 - **Modern UI** - Clean, responsive interface built with Next.js and Tailwind CSS
 - **Real-time Updates** - Instant synchronization with the backend
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Frontend
 - **Next.js** - React framework for production applications
@@ -27,7 +27,7 @@ LibraShare is a full-stack web application built with Next.js and Express that e
 - **MongoDB** - NoSQL database for data persistence
 - **CORS** - Cross-origin resource sharing for frontend-backend communication
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 LibraShare/
@@ -54,7 +54,7 @@ LibraShare/
 └── README.md               # This file
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -111,7 +111,7 @@ npm run dev
 
 Open your browser and visit `http://localhost:3000`
 
-## 📡 API Endpoints
+## API Endpoints
 
 ### Authentication Routes (`/api/auth`)
 
@@ -139,7 +139,7 @@ Open your browser and visit `http://localhost:3000`
 |--------|----------|-------------|
 | `GET` | `/` | Verify backend is running |
 
-## 🔐 Authentication
+## Authentication
 
 LibraShare uses JWT (JSON Web Tokens) for secure authentication:
 
@@ -149,7 +149,7 @@ LibraShare uses JWT (JSON Web Tokens) for secure authentication:
 4. All authenticated requests include the token in the Authorization header
 5. Backend validates token before processing requests
 
-## 🎨 Frontend Components
+## Frontend Components
 
 ### Header Component
 The main header displays the LibraShare logo and navigation menu with a modern gradient background.
@@ -161,7 +161,7 @@ Root layout includes global styles, font optimization, and provider setup for co
 - **Home** - Main landing page with book listings
 - Additional pages for book details, user profile, etc.
 
-## 📦 Dependencies
+## Dependencies
 
 ### Backend
 - `express` - Web framework
@@ -176,7 +176,7 @@ Root layout includes global styles, font optimization, and provider setup for co
 - `tailwindcss` - Styling framework
 - `axios` or `fetch` - HTTP client for API calls
 
-## 🧪 Testing
+## Testing
 
 To run tests (if configured):
 
@@ -184,7 +184,7 @@ To run tests (if configured):
 npm test
 ```
 
-## 🚀 Deployment
+## Deployment
 
 ### Frontend (Vercel)
 
@@ -204,7 +204,7 @@ Follow the prompts to connect your GitHub repository and deploy.
 3. Configure build and start commands
 4. Deploy
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Backend won't start
 
@@ -236,7 +236,7 @@ CORS is enabled in the backend. If issues persist:
 - Verify frontend and backend URLs in CORS configuration
 - Ensure requests include proper headers
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -244,20 +244,20 @@ CORS is enabled in the backend. If issues persist:
 4. Push to branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📝 License
+## License
 
 This project is open source and available under the MIT License.
 
-## 👤 Author
+## Author
 
 **Devyn Weir**
 - GitHub: [@webdevyn](https://github.com/webdevyn)
 
-## 📞 Support
+## Support
 
 For issues, questions, or suggestions, please open a GitHub Issue.
 
 ---
 
 **Last Updated**: July 16, 2026  
-**Status**: In Development 🚀
+**Status**: In Development
